@@ -20,7 +20,7 @@ RUN make
 # 6) YOLOv3 weight 파일 다운로드
 RUN wget https://data.pjreddie.com/files/yolov3.weights
 
-# 7) 우리가 만든 detect.sh 추가
+# 7)  detect.sh 추가
 COPY detect.sh /app/detect.sh
 RUN chmod +x /app/detect.sh
 
